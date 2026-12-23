@@ -34,6 +34,8 @@ On top of that routed WAN, a **Site-to-Site IPsec VPN tunnel (IKEv1)** is config
 
 ## 🗺️ Topology Diagram
 
+![Network topology](images/topology.png)
+
 ```
         HQ SITE (R1 / Router5)                              BRANCH SITE (R2 / Router4)
 
@@ -245,6 +247,38 @@ Initial packet loss on each new destination is expected — it's the time needed
 - DHCP Relay (`ip helper-address`)
 - 802.1Q VLAN Trunking (Router-on-a-Stick)
 - Cisco IOS CLI
+
+---
+
+## 📸 Screenshots
+
+**Ping**
+
+![Ping](images/01-ping.png)
+
+**R1 access lists isakmp SA**
+
+![R1 access lists isakmp SA](images/02-r1-access-lists-isakmp-sa.png)
+
+**R1 IPsec SA**
+
+![R1 IPsec SA](images/03-r1-ipsec-sa.png)
+
+**IPsec SA subnet1**
+
+![IPsec SA subnet1](images/04-ipsec-sa-subnet1.png)
+
+**IPsec SA subnet2**
+
+![IPsec SA subnet2](images/05-ipsec-sa-subnet2.png)
+
+**IPsec SA continued**
+
+![IPsec SA continued](images/06-ipsec-sa-continued.png)
+
+**R2 IP route**
+
+![R2 IP route](images/07-r2-ip-route.png)
 
 ---
 
